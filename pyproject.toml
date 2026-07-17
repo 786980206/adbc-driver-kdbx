@@ -1,0 +1,10 @@
+[project]
+name = "adbc-driver-kdbx"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "adbc-driver-manager>=1.11.0",
+    "pyarrow>=25.0.0",
+]

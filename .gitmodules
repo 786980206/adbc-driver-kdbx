@@ -1,0 +1,3 @@
+[submodule "thirdparty/nanoarrow"]
+	path = thirdparty/nanoarrow
+	url = https://github.com/apache/arrow-nanoarrow.git
